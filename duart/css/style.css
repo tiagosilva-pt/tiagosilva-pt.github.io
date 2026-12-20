@@ -14,6 +14,7 @@
 
 html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
 }
 
 body {
@@ -22,6 +23,7 @@ body {
     color: var(--text-color);
     line-height: 1.7;
     -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
 }
 
 .sr-only {
@@ -50,13 +52,14 @@ h1, h2, h3 {
 /* Hero Section */
 .hero {
     position: relative;
-    height: 100vh;
+    min-height: 100vh;
+    min-height: 100svh;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
     background-color: #fff;
-    padding: 2rem;
+    padding: 5rem 1.5rem;
 }
 
 .hero-nav {
@@ -123,7 +126,7 @@ h1, h2, h3 {
 }
 
 .hero-signature {
-    max-width: 400px;
+    max-width: min(400px, 82vw);
     width: 100%;
     height: auto;
     margin-bottom: 1.5rem;
@@ -275,10 +278,15 @@ h1, h2, h3 {
 }
 
 /* Responsive */
-@media (max-width: 900px) {
+@media (max-width: 1024px) {
+    .bio-section {
+        padding: 7rem 0;
+    }
+    .portfolio-section {
+        padding: 6rem 0;
+    }
     .bio-grid {
-        grid-template-columns: 1fr;
-        gap: 3rem;
+        gap: 3.5rem;
     }
     .gallery-grid {
         column-count: 2;
@@ -286,15 +294,64 @@ h1, h2, h3 {
     }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
+    .bio-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+    .bio-image {
+        max-width: 520px;
+        margin: 0 auto;
+        width: 100%;
+    }
+    .bio-text h2,
+    .portfolio-section h2 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 0 1.25rem;
+    }
     .hero-nav {
         top: 1.5rem;
-        right: 1.5rem;
+        left: 1rem;
+        right: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
         font-size: 0.72rem;
         gap: 0.5rem;
+        letter-spacing: 0.12em;
     }
     .hero h1 {
         font-size: 3.5rem;
+    }
+    .hero p {
+        font-size: 0.9rem;
+        letter-spacing: 0.14em;
+    }
+    .scroll-indicator {
+        bottom: 1.5rem;
+    }
+    .bio-section {
+        padding: 4.5rem 0;
+    }
+    .portfolio-section {
+        padding: 4.5rem 0;
+    }
+    .bio-text h2,
+    .portfolio-section h2 {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+    .bio-text p {
+        font-size: 1rem;
+    }
+    .bio-quote {
+        font-size: 1.15rem;
+        margin-top: 1.75rem;
+        padding-left: 1rem;
     }
     .gallery-grid {
         column-count: 1;
@@ -302,11 +359,23 @@ h1, h2, h3 {
     .gallery-item {
         margin-bottom: 2rem;
     }
-    .bio-section {
-        padding: 6rem 0;
+    .footer {
+        padding: 5rem 0 3rem;
     }
-    .portfolio-section {
-        padding: 6rem 0;
+    .copyright {
+        margin-top: 3rem;
+    }
+    .lightbox {
+        padding: 1rem;
+    }
+    .lightbox-close {
+        top: 12px;
+        right: 18px;
+        font-size: 40px;
+    }
+    .lightbox-content {
+        max-width: 96%;
+        max-height: 75vh;
     }
 }
 
