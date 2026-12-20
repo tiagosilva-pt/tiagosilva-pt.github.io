@@ -1,28 +1,50 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Duarte</title>
-    <link rel="stylesheet" href="css/style.css?v=1797779524355">
+    <title>Duarte — Pintor Contemporâneo</title>
+    <meta name="description" content="Duarte — Pintor Contemporâneo. Nascido em 1959 no Porto, trabalha com óleo, acrílico e desenho.">
+    <meta property="og:title" content="Duarte — Pintor Contemporâneo">
+    <meta property="og:description" content="Duarte — Pintor Contemporâneo. Nascido em 1959 no Porto, trabalha com óleo, acrílico e desenho.">
+    <meta property="og:type" content="website">
+    
+    <meta property="og:image" content="img/duarte.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Duarte — Pintor Contemporâneo">
+    <meta name="twitter:description" content="Duarte — Pintor Contemporâneo. Nascido em 1959 no Porto, trabalha com óleo, acrílico e desenho.">
+    <meta name="twitter:image" content="img/duarte.jpg">
+    <link rel="stylesheet" href="css/style.css?v=1797783875467">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
 <body>
     <header class="hero">
+        <nav class="hero-nav" aria-label="Navegação principal">
+            <a href="#bio">Artista</a>
+            <span aria-hidden="true">·</span>
+            <a href="#portfolio">Trabalhos</a>
+            <span aria-hidden="true">·</span>
+            <a href="#contact">Contacto</a>
+        </nav>
         <div class="hero-content">
-            <img src="img/signature.png" alt="Duarte Signature" class="hero-signature">
+            <h1 class="hero-title-signature"><img src="img/signature.png" alt="Duarte" class="hero-signature"><span class="sr-only">Duarte</span></h1>
             <p>Pintor Contemporâneo</p>
         </div>
+        <a href="#bio" class="scroll-indicator" aria-label="Descer para conhecer o artista">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </a>
     </header>
 
     <section id="bio" class="bio-section">
         <div class="container">
             <div class="bio-grid">
                 <div class="bio-image">
-                    <img src="img/duarte.jpg" alt="Duarte Photo">
+                    <img src="img/duarte.jpg" alt="Duarte">
                 </div>
                 <div class="bio-text">
                     <h2>O Artista</h2>
@@ -38,59 +60,119 @@
             <h2>Trabalhos</h2>
             <div class="gallery-grid">
                 
-                    <div class="gallery-item">
-                        <img src="img/12.jpg" alt="Artwork" loading="lazy">
-                    </div>
-                
-                    <div class="gallery-item">
-                        <img src="img/11.jpg" alt="Artwork" loading="lazy">
-                    </div>
-                
-                    <div class="gallery-item">
-                        <img src="img/10.jpg" alt="Artwork" loading="lazy">
-                    </div>
-                
-                    <div class="gallery-item">
-                        <img src="img/9.jpg" alt="Artwork" loading="lazy">
-                    </div>
-                
-                    <div class="gallery-item">
-                        <img src="img/8.jpg" alt="Artwork" loading="lazy">
-                    </div>
-                
-                    <div class="gallery-item">
-                        <img src="img/7.jpg" alt="Artwork" loading="lazy">
-                    </div>
-                
-                    <div class="gallery-item">
-                        <img src="img/6.jpg" alt="Artwork" loading="lazy">
-                    </div>
-                
-                    <div class="gallery-item">
-                        <img src="img/5.jpg" alt="Artwork" loading="lazy">
-                    </div>
-                
-                    <div class="gallery-item">
-                        <img src="img/4.jpg" alt="Artwork" loading="lazy">
-                    </div>
-                
-                    <div class="gallery-item">
-                        <img src="img/3.jpg" alt="Artwork" loading="lazy">
-                    </div>
-                
-                    <div class="gallery-item">
-                        <img src="img/2.jpg" alt="Artwork" loading="lazy">
-                    </div>
-                
-                    <div class="gallery-item">
-                        <img src="img/1.jpg" alt="Artwork" loading="lazy">
-                    </div>
-                
+                    <figure class="gallery-item" data-title="" data-year="2026" data-medium="Óleo s/ tela" data-dimensions="" data-status="">
+                        <img src="img/12.jpg" alt="Obra de Duarte" loading="lazy">
+                        
+                        <figcaption class="gallery-caption">
+                            <span class="caption-title">2026</span>
+                            <span class="caption-details">Óleo s/ tela</span>
+                            
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-title="" data-year="2026" data-medium="Óleo s/ tela" data-dimensions="" data-status="">
+                        <img src="img/11.jpg" alt="Obra de Duarte" loading="lazy">
+                        
+                        <figcaption class="gallery-caption">
+                            <span class="caption-title">2026</span>
+                            <span class="caption-details">Óleo s/ tela</span>
+                            
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-title="" data-year="2026" data-medium="Grafite" data-dimensions="" data-status="">
+                        <img src="img/10.jpg" alt="Obra de Duarte" loading="lazy">
+                        
+                        <figcaption class="gallery-caption">
+                            <span class="caption-title">2026</span>
+                            <span class="caption-details">Grafite</span>
+                            
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-title="" data-year="2026" data-medium="Óleo s/ tela" data-dimensions="" data-status="">
+                        <img src="img/9.jpg" alt="Obra de Duarte" loading="lazy">
+                        
+                        <figcaption class="gallery-caption">
+                            <span class="caption-title">2026</span>
+                            <span class="caption-details">Óleo s/ tela</span>
+                            
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-title="" data-year="2026" data-medium="Grafite" data-dimensions="" data-status="">
+                        <img src="img/8.jpg" alt="Obra de Duarte" loading="lazy">
+                        
+                        <figcaption class="gallery-caption">
+                            <span class="caption-title">2026</span>
+                            <span class="caption-details">Grafite</span>
+                            
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-title="" data-year="2024" data-medium="Acrílico s/ tela" data-dimensions="" data-status="">
+                        <img src="img/7.jpg" alt="Obra de Duarte" loading="lazy">
+                        
+                        <figcaption class="gallery-caption">
+                            <span class="caption-title">2024</span>
+                            <span class="caption-details">Acrílico s/ tela</span>
+                            
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-title="" data-year="2022" data-medium="Acrílico s/ tela" data-dimensions="" data-status="">
+                        <img src="img/6.jpg" alt="Obra de Duarte" loading="lazy">
+                        
+                        <figcaption class="gallery-caption">
+                            <span class="caption-title">2022</span>
+                            <span class="caption-details">Acrílico s/ tela</span>
+                            
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-title="" data-year="2026" data-medium="Lápis cor" data-dimensions="" data-status="">
+                        <img src="img/5.jpg" alt="Obra de Duarte" loading="lazy">
+                        
+                        <figcaption class="gallery-caption">
+                            <span class="caption-title">2026</span>
+                            <span class="caption-details">Lápis cor</span>
+                            
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-title="" data-year="2026" data-medium="Acrílico s/ tela" data-dimensions="" data-status="">
+                        <img src="img/4.jpg" alt="Obra de Duarte" loading="lazy">
+                        
+                        <figcaption class="gallery-caption">
+                            <span class="caption-title">2026</span>
+                            <span class="caption-details">Acrílico s/ tela</span>
+                            
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-title="" data-year="2026" data-medium="Óleo s/ tela" data-dimensions="" data-status="">
+                        <img src="img/3.jpg" alt="Obra de Duarte" loading="lazy">
+                        
+                        <figcaption class="gallery-caption">
+                            <span class="caption-title">2026</span>
+                            <span class="caption-details">Óleo s/ tela</span>
+                            
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-title="" data-year="2026" data-medium="Grafite" data-dimensions="" data-status="">
+                        <img src="img/2.jpg" alt="Obra de Duarte" loading="lazy">
+                        
+                        <figcaption class="gallery-caption">
+                            <span class="caption-title">2026</span>
+                            <span class="caption-details">Grafite</span>
+                            
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-title="" data-year="2026" data-medium="Acrílico s/ tela" data-dimensions="" data-status="">
+                        <img src="img/1.jpg" alt="Obra de Duarte" loading="lazy">
+                        
+                        <figcaption class="gallery-caption">
+                            <span class="caption-title">2026</span>
+                            <span class="caption-details">Acrílico s/ tela</span>
+                            
+                        </figcaption>
+                    </figure>
             </div>
         </div>
     </section>
 
-    <footer class="footer">
+    <footer id="contact" class="footer">
         <div class="container">
             <h2>Contacto</h2>
             <p><a href="mailto:manelduart@gmail.com">manelduart@gmail.com</a></p>
@@ -99,9 +181,10 @@
     </footer>
 
     <!-- Lightbox -->
-    <div id="lightbox" class="lightbox">
-        <span class="lightbox-close">&times;</span>
-        <img class="lightbox-content" id="lightbox-img">
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Visualização da obra">
+        <span class="lightbox-close" aria-label="Fechar">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
     </div>
 
     <script src="js/main.js"></script>
