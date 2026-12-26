@@ -58,7 +58,7 @@ h1, h2, h3 {
     align-items: center;
     justify-content: center;
     text-align: center;
-    background-color: #fff;
+    background-color: #ededed;
     padding: 5rem 1.5rem;
 }
 
@@ -186,7 +186,7 @@ h1, h2, h3 {
 /* Portfolio Section */
 .portfolio-section {
     padding: 8rem 0;
-    background-color: #fff;
+    background-color: #ededed;
 }
 
 .portfolio-section h2 {
